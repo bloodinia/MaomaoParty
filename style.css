@@ -34,3 +34,24 @@ footer span { color:var(--gold); padding-left:7px; }
 .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 @keyframes appear { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
 @media(max-width:480px) { .scene { min-height:540px; padding:32px 18px 20px; } .envelope { transform:scale(.9); } }
+.music-panel {
+  max-width: 440px;
+  margin: 25px auto;
+  padding: 20px;
+  background: #17372f;
+  border: 1px solid #c8a96a;
+  color: #f4ecd9;
+  text-align: center;
+}
+
+.music-panel p {
+  font-family: Georgia, serif;
+  color: #e0c994;
+}
+
+.music-panel iframe {
+  border: 1px solid #c8a96a;
+}
+.hidden {
+  display: none;
+}

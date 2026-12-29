@@ -28,6 +28,7 @@ form.addEventListener("submit", (event) => {
 envelopeButton.addEventListener("click", () => {
   envelope.classList.add("open");
   envelopeButton.querySelector(".open-label").textContent = "Your invitation is revealed";
+  document.querySelector(".music-panel").classList.remove("hidden");
   window.setTimeout(() => {
     inviteImage.classList.remove("hidden");
     inviteImage.scrollIntoView({ behavior: "smooth", block: "nearest" });
