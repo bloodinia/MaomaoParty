@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Private Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <section class="gate" id="gate" aria-labelledby="gate-title">
+      <div class="ornament">❀</div>
+      <p class="eyebrow">A little something, just for you</p>
+      <h1 id="gate-title">A Private Invitation</h1>
+      <p class="intro">The palace doors are waiting to be opened.</p>
+      <form id="password-form">
+        <label class="sr-only" for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter the secret password" autocomplete="off" required>
+        <button type="submit">Unlock invitation</button>
+      </form>
+      <p class="error" id="error" role="alert" aria-live="polite"></p>
+      <p class="hint">A little secret is required to enter.</p>
+    </section>
+
+    <section class="invitation hidden" id="invitation" aria-live="polite">
+      <p class="eyebrow">You have been expected</p>
+      <h1>Welcome, dear guest</h1>
+      <p class="intro">Break the seal to reveal your invitation.</p>
+      <button class="envelope-button" id="open-envelope" aria-label="Open the invitation envelope">
+        <span class="envelope">
+          <span class="letter">❀</span>
+          <span class="flap"></span>
+          <span class="seal">囍</span>
+        </span>
+        <span class="open-label">Open the envelope</span>
+      </button>
+      <div class="invite-image hidden" id="invite-image">
+        <img src="invitation.png" alt="Doris's 28th birthday invitation">
+        <button class="again" id="close-invitation">Close invitation</button>
+      </div>
+    </section>
+    <footer>With warmth & a touch of mystery <span>✦</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

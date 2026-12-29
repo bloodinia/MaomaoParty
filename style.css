@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Ma+Shan+Zheng&display=swap');
+:root { --jade:#254d43; --deep:#17372f; --gold:#c8a96a; --paper:#f4ecd9; --ink:#43372b; }
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; color:var(--paper); background:radial-gradient(ellipse at center,#456b5c 0%,#203f36 58%,#142d27 100%); font-family:'Cormorant Garamond',serif; display:grid; place-items:center; padding:24px; }
+.scene { width:min(100%,620px); min-height:600px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:42px 24px 24px; border:1px solid rgba(200,169,106,.55); outline:1px solid rgba(200,169,106,.18); outline-offset:8px; background:rgba(15,39,32,.28); box-shadow:0 24px 80px #081a16aa; }
+.gate,.invitation { width:100%; animation:appear .8s ease both; }
+.ornament { color:var(--gold); font-size:42px; margin-bottom:10px; }
+.eyebrow { color:#e0c994; letter-spacing:.22em; text-transform:uppercase; font-size:12px; }
+h1 { font-weight:500; font-size:clamp(36px,7vw,54px); margin:14px 0; }
+.intro { font-size:21px; color:#e7ddc7; margin:0 0 28px; }
+form { display:flex; flex-direction:column; gap:13px; width:min(100%,350px); margin:auto; }
+input { background:#f4ecd9; color:#243d34; border:1px solid var(--gold); border-radius:2px; padding:15px 16px; font:17px 'Cormorant Garamond',serif; text-align:center; outline:none; }
+button { cursor:pointer; border:1px solid var(--gold); background:linear-gradient(135deg,#c8a96a,#a9854d); color:#1d332b; padding:13px 20px; font:600 17px 'Cormorant Garamond',serif; letter-spacing:.04em; transition:transform .2s,filter .2s; }
+button:hover { transform:translateY(-2px); filter:brightness(1.08); }
+.hint,.error { min-height:18px; font-size:14px; color:#d9cba9; }
+.error { color:#f2b9a9; }
+.hidden { display:none !important; }
+.envelope-button { display:block; background:none; border:0; padding:12px; margin:0 auto; color:var(--paper); }
+.envelope { width:230px; height:150px; display:block; position:relative; margin:auto; background:#b6a078; box-shadow:0 12px 28px #081a1677; overflow:hidden; }
+.envelope:before,.envelope:after { content:""; position:absolute; bottom:0; width:0; height:0; border-style:solid; z-index:2; }
+.envelope:before { left:0; border-width:75px 115px 0; border-color:#d8c59e transparent transparent; }
+.envelope:after { right:0; border-width:75px 115px 0; border-color:#c9b486 transparent transparent; }
+.flap { position:absolute; top:0; left:0; width:0; height:0; border-left:115px solid transparent; border-right:115px solid transparent; border-top:88px solid #e2d2ae; transform-origin:top; transition:transform .8s ease; z-index:4; }
+.letter { position:absolute; top:12px; left:50%; transform:translateX(-50%); color:#8b4a43; font-size:48px; z-index:1; }
+.seal { position:absolute; top:54px; left:50%; transform:translateX(-50%); z-index:5; width:42px; height:42px; display:grid; place-items:center; border-radius:50%; background:#8e3935; color:#f4d9b3; font-family:'Ma Shan Zheng',serif; font-size:23px; box-shadow:0 2px 5px #42201d; transition:opacity .3s; }
+.envelope.open .flap { transform:rotateX(180deg); z-index:0; }
+.envelope.open .seal { opacity:0; }
+.open-label { display:block; margin-top:17px; color:#e8d9b7; letter-spacing:.08em; }
+.invite-image { margin:25px auto 0; width:min(100%,440px); animation:appear .6s ease both; }
+.invite-image img { display:block; width:100%; height:auto; border:7px solid #e7d8b6; box-shadow:0 12px 35px #071b15aa; }
+.again { margin-top:15px; }
+footer { margin-top:42px; color:#d5c59f; font-size:14px; letter-spacing:.08em; }
+footer span { color:var(--gold); padding-left:7px; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+@keyframes appear { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:480px) { .scene { min-height:540px; padding:32px 18px 20px; } .envelope { transform:scale(.9); } }
